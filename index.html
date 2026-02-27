@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f4f4f4;
+        }
+        .box {
+            background-color: white;
+            padding: 30px;
+            margin: auto;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Welcome!</h1>
+        <p><strong>Roll Number:</strong> 23pa1a05h1</p>
+        <p id="datetime"></p>
+    </div>
+
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+            document.getElementById("datetime").innerHTML =
+                "<strong>Current Date & Time:</strong> " + now.toLocaleString();
+        }
+
+        updateDateTime(); // Run once immediately
+        setInterval(updateDateTime, 1000); // Update every second
+    </script>
+
+</body>
+</html>
